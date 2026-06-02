@@ -1,0 +1,29 @@
+src/
+├── components/
+│   ├── Layout.tsx
+│   └── ui/
+│       ├── button.tsx
+│       ├── card.tsx
+│       ├── input.tsx
+│       └── label.tsx
+├── context/
+│   └── AuthContext.tsx
+├── lib/
+│   └── api.ts
+├── pages/
+│   ├── Dashboard.tsx
+│   ├── Login.tsx
+│   ├── Profile.tsx
+│   ├── Register.tsx
+│   ├── TripDetail.tsx
+│   └── TripNew.tsx
+├── App.tsx
+├── index.css
+└── main.tsx
+index.html
+package.json
+postcss.config.js
+tailwind.config.js
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
